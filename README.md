@@ -1,12 +1,18 @@
-# Python Calculator
+# Number Guessing Game
 
-Beginner calculator project using Python.
+A beginner Python game project where the player tries to guess a randomly generated number.
 
 ## Features
-- Addition
-- Subtraction
-- Multiplication
-- Division
+- Random number generation
+- Limited attempts
+- Too high / Too low hints
+- Game over system
+- Winning condition
 
-## Run
+## Technologies Used
+- Python
+
+## How to Run
+
+```bash
 python main.py
